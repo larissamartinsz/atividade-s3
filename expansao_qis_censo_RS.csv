@@ -1,0 +1,5 @@
+configuracao,qis_total,qis_adicionados,unicidade_real,perfis_distintos_sobre_n,correcao_agregada_real
+Censo - 6 QIs,6,"município; ocupação além de idade, sexo, raça/cor e escolaridade",0.4238107002,0.5457840185,0.5457840185
+Censo - 7 QIs,7,"6 QIs + situação urbana/rural (V1006)",0.4608413885,0.5828924918,0.5828924918
+Censo - 8 QIs,8,"7 QIs + relação no domicílio (V0502)",0.5933437671,0.6998198702,0.6998198702
+Censo - 9 QIs,9,"8 QIs + município de residência em 31/07/2005 (V6264)",0.6315023375,0.7287990937,0.7287990937
